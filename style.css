@@ -338,3 +338,15 @@ footer {
 .warning-text {
     color: #9a5b00;
 }
+
+
+/* Arch-style release mirror links */
+.mirror-link {
+    color: #0538ad;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.mirror-link:hover {
+    text-decoration: underline;
+}
