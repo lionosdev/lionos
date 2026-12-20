@@ -39,6 +39,7 @@ body {
 }
 
 .brand-mark {
+    display: none;
     display: grid;
     place-items: center;
     width: 34px;
@@ -332,4 +333,8 @@ footer {
     .release-table {
         min-width: 580px;
     }
+}
+
+.warning-text {
+    color: #9a5b00;
 }
